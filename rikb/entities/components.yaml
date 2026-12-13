@@ -1,0 +1,44 @@
+---
+components:
+  - id: COMP-001
+    type: documentation
+    name: Project README
+    repo_relative_path: README.md
+    evidence:
+      - EVID-002
+    file_id: FILE-001
+  - id: COMP-002
+    type: manifest
+    name: Node package manifest
+    repo_relative_path: package.json
+    evidence:
+      - EVID-003
+    file_id: FILE-002
+  - id: COMP-003
+    type: source
+    name: React component module
+    repo_relative_path: src/App.jsx
+    evidence:
+      - EVID-004
+    file_id: FILE-003
+  - id: COMP-004
+    type: workflow
+    name: GitHub Actions workflow definition
+    repo_relative_path: .github/workflows/deploy.yml
+    evidence:
+      - EVID-005
+    file_id: FILE-004
+  - id: COMP-005
+    type: test
+    name: Test source file
+    repo_relative_path: test/sleepDebt.test.js
+    evidence:
+      - EVID-006
+    file_id: FILE-005
+  - id: COMP-006
+    type: test
+    name: Test source file
+    repo_relative_path: test/dateService.test.js
+    evidence:
+      - EVID-007
+    file_id: FILE-006

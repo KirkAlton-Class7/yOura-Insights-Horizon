@@ -1,0 +1,14 @@
+---
+strengths:
+  - id: STR-001
+    observation: A tracked README provides a navigation entry point.
+    evidence:
+      - EVID-002
+  - id: STR-002
+    observation: Test assets can be located from the committed tree.
+    evidence:
+      - EVID-006
+  - id: STR-003
+    observation: CI configuration can be inspected directly in Git.
+    evidence:
+      - EVID-005

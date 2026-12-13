@@ -1,0 +1,28 @@
+---
+id: REPO-001
+type: repository
+name: yOura-Insights-Horizon
+purpose: The README introduction mentions dashboards, deployment, web applications.
+repository_type:
+  - package-based project
+  - CI workflow definitions
+  - test sources
+languages_by_file_extension:
+  JavaScript: 103
+  Markdown: 2
+  YAML: 1
+  HTML: 1
+source_commit: 25b0f0ab9d51a6b3ec384110feba11edebdc3cbc
+confidence: High for source presence
+evidence:
+  - EVID-001
+  - EVID-002
+  - EVID-003
+  - EVID-004
+  - EVID-005
+  - EVID-006
+  - EVID-007
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity

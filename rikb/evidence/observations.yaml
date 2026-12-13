@@ -1,0 +1,44 @@
+---
+observations:
+  - id: EVID-001
+    type: git_metadata
+    source_id: SRC-001
+    quote_or_summary: The source revision contains 5216 regular tracked files.
+    observed_at: '2026-12-13T18:51:58Z'
+    confidence: High
+  - id: EVID-002
+    type: documentation
+    source_id: SRC-002
+    quote_or_summary: Project README is present at the cited revision.
+    observed_at: '2026-12-13T18:51:58Z'
+    confidence: High
+  - id: EVID-003
+    type: manifest
+    source_id: SRC-003
+    quote_or_summary: Node package manifest is present at the cited revision.
+    observed_at: '2026-12-13T18:51:58Z'
+    confidence: High
+  - id: EVID-004
+    type: source
+    source_id: SRC-004
+    quote_or_summary: React component module is present at the cited revision.
+    observed_at: '2026-12-13T18:51:58Z'
+    confidence: High
+  - id: EVID-005
+    type: workflow
+    source_id: SRC-005
+    quote_or_summary: GitHub Actions workflow definition is present at the cited revision.
+    observed_at: '2026-12-13T18:51:58Z'
+    confidence: High
+  - id: EVID-006
+    type: test
+    source_id: SRC-006
+    quote_or_summary: Test source file is present at the cited revision.
+    observed_at: '2026-12-13T18:51:58Z'
+    confidence: High
+  - id: EVID-007
+    type: test
+    source_id: SRC-007
+    quote_or_summary: Test source file is present at the cited revision.
+    observed_at: '2026-12-13T18:51:58Z'
+    confidence: High

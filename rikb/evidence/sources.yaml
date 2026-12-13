@@ -1,0 +1,49 @@
+---
+sources:
+  - id: SRC-001
+    type: git_metadata
+    version_or_commit: 25b0f0ab9d51a6b3ec384110feba11edebdc3cbc
+    related_evidence:
+      - EVID-001
+  - id: SRC-002
+    type: documentation
+    version_or_commit: 25b0f0ab9d51a6b3ec384110feba11edebdc3cbc
+    related_evidence:
+      - EVID-002
+    repo_relative_path: README.md
+    git_blob: b65e12f4bd121117e1487052206812fc3dd4677c
+  - id: SRC-003
+    type: manifest
+    version_or_commit: 25b0f0ab9d51a6b3ec384110feba11edebdc3cbc
+    related_evidence:
+      - EVID-003
+    repo_relative_path: package.json
+    git_blob: c0d8a64baefd95ed144a3fa8a91aa6f0c98766eb
+  - id: SRC-004
+    type: source
+    version_or_commit: 25b0f0ab9d51a6b3ec384110feba11edebdc3cbc
+    related_evidence:
+      - EVID-004
+    repo_relative_path: src/App.jsx
+    git_blob: 613bfcf2a62ea8f8eea9122d4dd9f79128ab93ee
+  - id: SRC-005
+    type: workflow
+    version_or_commit: 25b0f0ab9d51a6b3ec384110feba11edebdc3cbc
+    related_evidence:
+      - EVID-005
+    repo_relative_path: .github/workflows/deploy.yml
+    git_blob: 2b347b390b1a63d0d3a5070b9cf3eae8d2fbf26b
+  - id: SRC-006
+    type: test
+    version_or_commit: 25b0f0ab9d51a6b3ec384110feba11edebdc3cbc
+    related_evidence:
+      - EVID-006
+    repo_relative_path: test/sleepDebt.test.js
+    git_blob: aa12956d71c37e5a1cd48959eeabc19116981544
+  - id: SRC-007
+    type: test
+    version_or_commit: 25b0f0ab9d51a6b3ec384110feba11edebdc3cbc
+    related_evidence:
+      - EVID-007
+    repo_relative_path: test/dateService.test.js
+    git_blob: 7ccc820c38f82376d02010d7753ab4bcc2976768

@@ -1,0 +1,16 @@
+---
+tracked_regular_files: 5216
+sampled_file_count: 6
+directories:
+  - id: DIR-001
+    repo_relative_path: .github
+    tracked_entries: 1
+  - id: DIR-002
+    repo_relative_path: assets
+    tracked_entries: 14
+  - id: DIR-003
+    repo_relative_path: src
+    tracked_entries: 82
+  - id: DIR-004
+    repo_relative_path: test
+    tracked_entries: 17
